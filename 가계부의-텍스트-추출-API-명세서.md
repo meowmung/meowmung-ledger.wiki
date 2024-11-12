@@ -28,29 +28,31 @@
 {
   "date": "2023-10-15",
   "location": "경기도 하남시 루트231",
-  "items": 
-[
+  "items": [
     {
       "name": "장난감",
-      "price": 4500
+      "price": 4500,
+      "category": "애완용품"
     },
     {
       "name": "사료",
-      "price": 70000
+      "price": 70000,
+      "category": "애완용품"
     }
-],
-    "total_amount": 11500
+  ],
+  "total_amount": 11500
 }
 ```
 
-| Field         | Type       | Description                             |
-|---------------|------------|-----------------------------------------|
-| date          | string     | 영수증의 날짜 (YYYY-MM-DD 형식)         |
-| location      | string     | 영수증에 표시된 장소 또는 매장 이름     |
-| items         | list       | 영수증에 있는 상품 목록                 |
-| items.name    | string     | 각 상품의 이름                          |
-| items.price   | integer    | 각 상품의 가격                          |
-| total_amount  | integer    | 영수증의 총 금액                         |
+| 필드명          | 타입       | 설명                                  |
+|-----------------|------------|-----------------------------------|
+| date            | string     | 영수증 날짜 (YYYY-MM-DD 형식)         |
+| location        | string     | 영수증에 표시된 장소 또는 매장 이름       |
+| items           | list       | 영수증에 포함된 상품 목록               |
+| items.name      | string     | 각 상품의 이름                       |
+| items.price     | integer    | 각 상품의 가격                       |
+| items.category  | string     | 각 상품의 카테고리                    |
+| total_amount    | integer    | 영수증의 총 금액                     |
 
 
 
