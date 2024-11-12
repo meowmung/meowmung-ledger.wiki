@@ -37,10 +37,10 @@
     {
       "name": "사료",
       "price": 70000,
-      "category": "애완용품"
+      "category": "식비"
     }
   ],
-  "total_amount": 11500
+  "total_amount": 74500
 }
 ```
 
