@@ -25,34 +25,38 @@
 ## 4. Response
 
 ```json
-{
-  "date": "2023-10-15",
-  "location": "경기도 하남시 루트231",
-  "items": [
-    {
-      "name": "장난감",
-      "price": 4500,
-      "category": "애완용품"
-    },
-    {
-      "name": "사료",
-      "price": 70000,
-      "category": "식비"
-    }
-  ],
-  "total_amount": 74500
-}
+        {
+            "date": "2024-11-11",
+            "location": "경기 하남시 신평로168번길 56 1층, 루트231 애견카페 애견유치원",
+            "items": [
+                {
+                    "name": "장난감",
+                    "price": 13500,
+                    "count": 3,
+                    "category": "용품"
+                },
+                {
+                    "name": "사료",
+                    "price": 70000,
+                    "count": 1,
+                    "category": "식비"
+                }
+            ],
+            "total_amount": 83500
+        }
 ```
 
-| 필드명          | 타입       | 설명                                  |
-|-----------------|------------|-----------------------------------|
-| date            | string     | 영수증 날짜 (YYYY-MM-DD 형식)         |
-| location        | string     | 영수증에 표시된 장소 또는 매장 이름       |
-| items           | list       | 영수증에 포함된 상품 목록               |
-| items.name      | string     | 각 상품의 이름                       |
-| items.price     | integer    | 각 상품의 가격                       |
-| items.category  | string     | 각 상품의 카테고리                    |
-| total_amount    | integer    | 영수증의 총 금액                     |
+        | 필드명          | 타입       | 설명                                  |
+        |-----------------|------------|-----------------------------------|
+        | date            | string     | 영수증 날짜 (YYYY-MM-DD 형식)         |
+        | location        | string     | 영수증에 표시된 장소 또는 매장 이름        |
+        | items           | list       | 영수증에 포함된 상품 목록                |
+        | items.name      | string     | 각 상품의 이름                        |
+        | items.count     | integer    | 각 상품의 수량                        |
+        | items.price     | integer    | 각 상품의 가격                        |
+        | items.category  | string     | 각 상품의 카테고리                     |
+        | total_amount    | integer    | 영수증의 총 금액                      |
+
 
 
 
